@@ -1,3 +1,3 @@
-# WEEEEED
+# Inizio Discord
 
-حمّل البرنامج من هنا: **[WEEEEED Setup](https://github.com/WEEEEED/weeeeed-updates/releases/latest/download/WEEEEED-Setup.exe)**
+حمّل البرنامج من هنا: **[Inizio Discord Setup](https://github.com/WEEEEED/inizio-discord-setup/releases/latest/download/Inizio-Discord-Setup.exe)**
