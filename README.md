@@ -1,7 +1,7 @@
 <p align="center"><img src="inizio.png" width="120" alt="Inizio Discord"></p>
 <h1 align="center">Inizio Discord</h1>
 
-<p align="center"><a href="https://github.com/WEEEEED/inizio-discord-setup/releases/latest/download/Inizio-Discord-Setup.exe"><b>⬇ حمّل Inizio Discord &nbsp;·&nbsp; Download Inizio Discord</b></a></p>
+<h2 align="center" dir="rtl"><a href="https://github.com/WEEEEED/inizio-discord-setup/releases/latest/download/Inizio-Discord-Setup.exe">⬇️ حمّل اللانشر</a></h2>
 
 <p align="center"><sub>Windows 10 / 11</sub></p>
 
