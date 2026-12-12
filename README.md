@@ -7,6 +7,12 @@
 
 <br>
 
+<h3 align="center" dir="rtl">شرح بالفيديو</h3>
+
+https://github.com/user-attachments/assets/d4938ea1-3635-43fa-b7d9-f541deef1ae1
+
+<br>
+
 <div dir="rtl" align="right">
 
 ## طريقة التثبيت
