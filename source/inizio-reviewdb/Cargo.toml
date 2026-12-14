@@ -1,0 +1,11 @@
+[package]
+name              = "inizio-reviewdb"
+version           = "0.4.1"
+edition.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = [ "cdylib" ]
+
+[dependencies]
+sunbird-sdk = { workspace = true }
