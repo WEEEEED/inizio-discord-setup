@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<!-- The page behind everyone's link (server/suggest/invites.js): docs/ of the public repo inizio-discord-setup, on GitHub Pages,
+     with assets/baloo.css next to it.
+     The address ends with "?" and the code. The referrer stays whole on purpose: Windows writes it on the downloaded file. -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="unsafe-url">
+<meta name="theme-color" content="#5865f2">
+<meta name="robots" content="noindex">
+<title>Inizio Discord</title>
+<meta property="og:title" content="Inizio Discord">
+<meta property="og:description" content="دسكورد فينكس خفيف مع بلوقنات">
+<meta property="og:image" content="https://weeeeed.github.io/inizio-discord-setup/inizio.png">
+<link rel="icon" href="inizio.png">
+<link rel="stylesheet" href="baloo.css">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; display: grid; place-items: center; padding: 28px 18px; background: #1e1f22; color: #f2f3f5; font-family: 'Baloo', system-ui, sans-serif; text-align: center; }
+  main { width: 100%; max-width: 520px; }
+  .cubes { display: flex; justify-content: center; align-items: flex-end; gap: 6px; height: 118px; direction: ltr; }
+  .cubes svg { width: 62px; height: 80px; animation: bob 3.2s ease-in-out infinite alternate; }
+  .cubes svg:nth-child(2) { width: 82px; height: 106px; animation-delay: -1.1s; } .cubes svg:nth-child(3) { animation-delay: -2.1s; }
+  @keyframes bob { to { transform: translateY(-9px); } }
+  @media (prefers-reduced-motion: reduce) { .cubes svg { animation: none; } }
+  h1 { font-size: clamp(34px, 9vw, 50px); font-weight: 800; line-height: 1.2; margin-top: 22px; }
+  .by { display: inline-block; margin-top: 22px; padding: 3px 16px; border-radius: 5px; background: #9b6bff; box-shadow: 0 5px 0 #6a3fd0; font-weight: 700; } .by + h1 { margin-top: 14px; }
+  h2 { font-size: 20px; font-weight: 600; color: #b9bbc4; margin-top: 4px; }
+  a.get { display: inline-block; margin: 30px 0 12px; padding: 15px 44px 13px; border-radius: 8px; background: #5865f2; box-shadow: 0 9px 0 #3a45b8; color: #fff; font-size: 23px; font-weight: 800; text-decoration: none; transition: transform .07s, box-shadow .07s; }
+  a.get:hover { background: #6672f5; } a.get:active { transform: translateY(7px); box-shadow: 0 2px 0 #3a45b8; } a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+  p { color: #b9bbc4; font-size: 16px; line-height: 1.7; margin-top: 12px; } p.pc { color: #ffd93d; font-weight: 700; }
+  nav { margin-top: 26px; font-size: 16px; } nav a { color: #f2f3f5; font-weight: 700; margin: 0 10px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <div class="cubes" aria-hidden="true">
+    <svg viewBox="0 0 58 74"><path fill="#1f93a5" d="M0 14.5L29 29V74L0 59.5Z"/><path fill="#3bbccc" d="M58 14.5L29 29V74L58 59.5Z"/><path fill="#9be9f1" d="M29 0L58 14.5L29 29L0 14.5Z"/></svg>
+    <svg viewBox="0 0 58 74"><path fill="#3a45b8" d="M0 14.5L29 29V74L0 59.5Z"/><path fill="#5865f2" d="M58 14.5L29 29V74L58 59.5Z"/><path fill="#98a1ff" d="M29 0L58 14.5L29 29L0 14.5Z"/></svg>
+    <svg viewBox="0 0 58 74"><path fill="#c8930a" d="M0 14.5L29 29V74L0 59.5Z"/><path fill="#f2b91d" d="M58 14.5L29 29V74L58 59.5Z"/><path fill="#ffe57d" d="M29 0L58 14.5L29 29L0 14.5Z"/></svg>
+  </div>
+  <div class="by" id="by" data-en="Your friend invited you" hidden>خويك يدعوك</div>
+  <h1><bdi>Inizio Discord</bdi></h1>
+  <h2 data-en="A light Discord Phoenix with plugins">دسكورد فينكس خفيف مع بلوقنات</h2>
+  <a class="get" id="get" href="https://github.com/WEEEEED/inizio-discord-setup/releases/latest/download/Inizio-Discord-Setup.exe" data-en="Download for Windows">حمّل للويندوز</a>
+  <p class="pc" id="pc" data-en="It works on a Windows PC. Open this link there." hidden>يشتغل على الكمبيوتر بس، افتح الرابط من جهازك.</p>
+  <p id="say" data-en="When you install it from here and sign in, the developer sees your Discord name, and that you came through your friend." hidden>إذا ثبّته من هنا وسجّلت دخولك، يوصل للمطوّر اسم حسابك في دسكورد وإنك جيت عن طريق خويك.</p>
+  <nav><a href="https://discord.gg/PxrNg2kQB2" data-en="Our server">سيرفرنا</a><a href="https://github.com/WEEEEED/inizio-discord-setup" data-en="On GitHub">صفحة البرنامج</a></nav>
+</main>
+<script>
+  const code = (/^\?([a-z2-9]{6})(?=$|[&=])/.exec(location.search) || [])[1];
+  if (!/^ar/i.test(navigator.language || 'ar')) {
+    document.documentElement.lang = 'en'; document.documentElement.dir = 'ltr';
+    document.querySelectorAll('[data-en]').forEach((e) => (e.textContent = e.dataset.en));
+  }
+  document.getElementById('by').hidden = document.getElementById('say').hidden = !code;
+  document.getElementById('pc').hidden = /Windows NT/.test(navigator.userAgent);
+  // for a browser that doesn't write the address on the file: the server keeps the code for this connection, two days
+  if (code) document.getElementById('get').addEventListener('click', () => navigator.sendBeacon('https://13-140-145-143.sslip.io/inizio/invite/open', JSON.stringify({ code })));
+</script>
+</body>
+</html>
